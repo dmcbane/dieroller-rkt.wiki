@@ -40,4 +40,4 @@ As you've probably already figured out from the examples above, you can specify 
     dieroller --dice 4 --sides 6 --keep 3
   
 
-[Building Die Roller]
+[Building Die Roller](https://github.com/dmcbane/dieroller/wiki/Building-Die-Roller)
