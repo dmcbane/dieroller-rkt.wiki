@@ -39,3 +39,5 @@ As you've probably already figured out from the examples above, you can specify 
     dieroller --dice 5 --sides 100 --modifier +4 --keep 3
     dieroller --dice 4 --sides 6 --keep 3
   
+
+[Building Die Roller]
