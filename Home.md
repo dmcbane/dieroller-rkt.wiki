@@ -41,4 +41,6 @@ As you've probably already figured out from the examples above, you can specify 
   
 ## Preparing to Use Die Roller
 
-All of the examples above assume that you have built a binary version of **Die Roller** and that it is in your executable path.  See [Building Die Roller](https://github.com/dmcbane/dieroller/wiki/Building-Die-Roller).  You can run **Die Roller** without building the executable with the `racket` command followed by the script name and parameters.  For example, `racket dieroller.rkt --dice 4 --sides 4 --modifier +4`.
+All of the examples above assume that you have built a binary version of **Die Roller** and that it is in your executable path.  To ceate a binary version of **Die Roller**, see [Building Die Roller](https://github.com/dmcbane/dieroller/wiki/Building-Die-Roller).
+
+You can run **Die Roller** without building the binary executable by running the `racket` command followed by the script name and parameters.  For example, `racket dieroller.rkt --dice 4 --sides 4 --modifier +4`.
